@@ -1,0 +1,49 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Desarrollo Web",
+      "description": "Creamos aplicaciones web modernas y responsivas con React, Vue y tecnologías latest-gen.",
+      "icon": "💻",
+      "features": ["Frontend moderno", "Responsive Design", "Optimización SEO"]
+    },
+    {
+      "id": 2,
+      "name": "Cloud Computing",
+      "description": "Soluciones en la nube con AWS, Azure y Google Cloud para escalabilidad garantizada.",
+      "icon": "☁️",
+      "features": ["Infraestructura escalable", "Bases de datos en la nube", "DevOps y CI/CD"]
+    },
+    {
+      "id": 3,
+      "name": "Inteligencia Artificial",
+      "description": "Implementamos soluciones de IA y Machine Learning para automatizar procesos.",
+      "icon": "🤖",
+      "features": ["Machine Learning", "Análisis de datos", "Automatización inteligente"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Dashboard Analítico E-Commerce",
+      "description": "Plataforma de análisis en tiempo real para monitoreo de ventas y comportamiento de usuarios.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=300&fit=crop",
+      "technologies": ["React", "Node.js", "MongoDB", "Chart.js"],
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "title": "App Mobile de Gestión de Tareas",
+      "description": "Aplicación móvil multiplataforma para organizar proyectos y tareas con sincronización en tiempo real.",
+      "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=300&fit=crop",
+      "technologies": ["React Native", "Firebase", "Expo", "Redux"],
+      "link": "#"
+    }
+  ],
+  "skills": {
+    "frontend": ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "Vue.js"],
+    "backend": ["Node.js", "Python", "PostgreSQL", "MongoDB", "REST API"],
+    "devops": ["Docker", "Kubernetes", "AWS", "GitHub Actions", "Nginx"],
+    "tools": ["Git", "VS Code", "Figma", "Jira", "Postman"]
+  }
+}
